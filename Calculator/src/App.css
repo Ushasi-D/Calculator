@@ -1,0 +1,73 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+body{
+  background-color: rgba(48, 47, 47, 0.458);
+}
+
+.calculator {
+  max-width: 300px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.buttons button {
+  width: 60px;
+  height: 60px;
+  font-size: 18px;
+  margin: 5px;
+}
+.buttons .clear{
+  width: 80px;
+  height: 60px;
+  font-size: 18px;
+  margin: 5px;
+}
+.result {
+  margin: 10px;
+  font-weight: bold;
+}
+.app-container {
+  display: flex;
+}
+
+.menu {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+
+.hamburger {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu-options {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.menu-options button {
+  margin: 5px 0;
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.content {
+  margin-left: 80px;
+  padding: 20px;
+  flex-grow: 1;
+}

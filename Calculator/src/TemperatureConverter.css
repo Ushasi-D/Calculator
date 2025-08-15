@@ -1,0 +1,129 @@
+/* TemperatureConverter.css */
+
+.temp-calculator {
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+  background-color: #3a2b2b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.temp-calculator input {
+  width: 90%;
+  padding: 10px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #1f1818;
+  background-color: #1e1818;
+  color: #fff;
+}
+
+
+.dropdown {
+  padding: 8px;
+  margin-left: 8px;
+  border-radius: 6px;
+  border: 1px solid #211818;
+  font-size: 16px;
+  background-color: rgb(12, 9, 9);
+  color: #fff;
+  cursor: pointer;
+}
+
+.dropdown:focus {
+  outline: none;
+  border-color: #666;
+}
+
+.dropdown option {
+  padding: 5px;
+  background-color: #1e1818;
+  color: #fff;
+}
+
+.temp-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.temp-buttons button {
+  width: 60px;
+  height: 40px;
+  font-size: 18px;
+  margin: 5px;
+  border-radius: 10px;
+  border: none;
+  background-color: #1e1818;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.temp-buttons button:hover {
+  background-color: #f57f7f;
+  transform: scale(1.05);
+}
+
+.temp-buttons .clear {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+.temp-buttons .clear:hover {
+  background-color: #ff1a1a;
+}
+
+.temp-result {
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+
+.history {
+  margin-top: 15px;
+  text-align: left;
+  background-color: #1e1818;
+  padding: 10px;
+  border-radius: 8px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.history h3 {
+  color: #efe9e9;
+  margin-bottom: 8px;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.history li {
+  font-size: 14px;
+  color: #ddd;
+  border-bottom: 1px solid #333;
+  padding: 4px 0;
+}
+
+.temp-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.dropdown-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px; /* space between dropdowns */
+  margin: 8px 0;
+  color: #fff;
+}
+
